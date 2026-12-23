@@ -1,1 +1,0 @@
-# TECK-SPARK
